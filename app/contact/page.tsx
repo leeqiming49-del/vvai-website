@@ -9,11 +9,11 @@ import { Textarea } from "@/components/ui/textarea";
 
 export default function ContactPage() {
   return <PageShell><section className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
-    <SectionHeading eyebrow="CONTACT" title="Start a private conversation." text="Tell us what you're building, where the friction is, and what a strong outcome would look like." />
+    <SectionHeading eyebrow="START A PROJECT" title="Tell VvAI what needs to work better." text="Share the workflow, repeated task, dashboard idea, or website need. The best MVP starts with a clear business problem." />
     <div className="mt-12 grid gap-5 lg:grid-cols-2">
-      <Card className="p-6 md:p-8"><h2 className="text-xl font-semibold text-white">Send a message</h2><p className="mb-6 mt-2 text-sm text-slate-500">Prototype form. Messages stay in this browser session only.</p><MockForm buttonLabel="Send Mock Message" successMessage="Message captured locally. No email was sent."><Input required placeholder="Your name" /><Input required type="email" placeholder="Email address" /><Input placeholder="Company or project" /><Textarea required placeholder="Tell us about the opportunity..." /></MockForm></Card>
+      <Card className="border-cyan/15 bg-white/[.025] p-6 md:p-8"><h2 className="text-xl font-semibold text-white">Project request</h2><p className="mb-6 mt-2 text-sm text-slate-500">Prototype form. Messages stay in this browser session only.</p><MockForm buttonLabel="Start a Project" successMessage="Project request captured locally. No email was sent."><Input required placeholder="Your name" /><Input required type="email" placeholder="Email address" /><Input placeholder="Business or project name" /><Textarea required placeholder="What manual process, dashboard, or digital tool would you like to improve?" /></MockForm></Card>
       <div className="space-y-5">
-        <Card className="p-6 md:p-8"><div className="flex items-center gap-3"><CalendarDays className="text-cyan" /><h2 className="text-xl font-semibold text-white">Book a session</h2></div><p className="mb-6 mt-3 text-sm text-slate-500">Choose a preferred date and time for a private discovery call.</p><AppointmentForm /></Card>
+        <Card className="bg-white/[.025] p-6 md:p-8"><div className="flex items-center gap-3"><CalendarDays className="text-cyan" /><h2 className="text-xl font-semibold text-white">Request a discovery session</h2></div><p className="mb-6 mt-3 text-sm text-slate-500">Choose a preferred date and time to discuss the workflow and possible MVP.</p><AppointmentForm /></Card>
         <Card className="grid gap-4 p-6 text-sm text-slate-400 sm:grid-cols-2"><span className="flex gap-2"><Mail className="text-cyan" size={17} /> hello@vvai.studio</span><span className="flex gap-2"><MapPin className="text-cyan" size={17} /> Kuala Lumpur, MY</span></Card>
       </div>
     </div>

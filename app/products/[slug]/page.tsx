@@ -20,20 +20,20 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
       <Link href="/products" className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white"><ArrowLeft size={15} /> Back to products</Link>
       <div className="mt-10 grid gap-6 lg:grid-cols-[1fr_360px]">
         <div>
-          <Card className={`relative overflow-hidden bg-gradient-to-br ${product.gradient} p-8 md:p-12`}>
+          <Card className={`relative overflow-hidden border-cyan/15 bg-gradient-to-br ${product.gradient} p-8 md:p-12`}>
             <div className="absolute -right-12 -top-12 h-56 w-56 rounded-full border border-cyan/15 bg-cyan/5 blur-2xl" />
             <Icon className="text-cyan" size={42} />
             <Badge className="mt-20">{product.eyebrow}</Badge>
             <h1 className="mt-5 text-5xl font-semibold tracking-[-.06em] text-white md:text-7xl">{product.name}</h1>
             <p className="mt-5 max-w-2xl text-lg leading-8 text-slate-300">{product.description}</p>
           </Card>
-          <div className="mt-8 grid gap-8 md:grid-cols-2">
-            <div><p className="text-xs font-bold tracking-[.18em] text-cyan">THE PRODUCT</p><p className="mt-4 leading-7 text-slate-400">{product.longDescription}</p></div>
-            <div><p className="text-xs font-bold tracking-[.18em] text-cyan">INCLUDED</p><div className="mt-4 space-y-3">{product.features.map((feature) => <div key={feature} className="flex gap-2 text-sm text-slate-300"><CheckCircle2 size={17} className="text-cyan" />{feature}</div>)}</div></div>
+          <div className="mt-6 grid gap-4 md:grid-cols-2">
+            <Card className="bg-white/[.025] p-6"><p className="text-xs font-bold tracking-[.18em] text-cyan">THE SOLUTION</p><p className="mt-4 leading-7 text-slate-400">{product.longDescription}</p></Card>
+            <Card className="bg-white/[.025] p-6"><p className="text-xs font-bold tracking-[.18em] text-cyan">WHAT THE MVP INCLUDES</p><div className="mt-4 space-y-3">{product.features.map((feature) => <div key={feature} className="flex gap-2 text-sm text-slate-300"><CheckCircle2 size={17} className="mt-0.5 shrink-0 text-cyan" />{feature}</div>)}</div></Card>
           </div>
         </div>
         <div className="space-y-4">
-          <Card className="p-6"><p className="text-xs font-bold tracking-[.18em] text-slate-500">PROJECT INVESTMENT</p><p className="mt-3 text-3xl font-semibold text-white">{product.price}</p><p className="mt-1 text-xs text-slate-500">{product.cadence}</p><Button className="mt-5 w-full" asChild><Link href="/contact">Discuss this product <ArrowRight size={15} /></Link></Button></Card>
+          <Card className="border-cyan/15 bg-gradient-to-br from-cyan/[.07] to-violet/[.04] p-6"><p className="text-xs font-bold tracking-[.18em] text-slate-500">MVP STARTING POINT</p><p className="mt-3 text-3xl font-semibold text-white">{product.price}</p><p className="mt-1 text-xs text-slate-500">{product.cadence}</p><Button className="mt-5 w-full" asChild><Link href="/contact">Start a Project <ArrowRight size={15} /></Link></Button></Card>
           <PaymentPanel />
         </div>
       </div>

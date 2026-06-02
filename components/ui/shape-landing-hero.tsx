@@ -49,7 +49,7 @@ export function HeroGeometric({
   badge = "VvAI Automation Systems",
   title1 = "Build Smarter",
   title2 = "Business Systems",
-  description = "VvAI helps business owners, F&B operators, creators, and small teams turn messy daily operations into clear dashboards, automated workflows, and simple digital systems.",
+  description = "VvAI helps business owners turn messy operations, P&L, sales data, customer feedback, and repeated manual tasks into clear dashboards and automated workflows.",
 }: {
   badge?: string;
   title1?: string;

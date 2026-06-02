@@ -1,41 +1,41 @@
-import { ChartNoAxesCombined, MessageSquareText, PanelsTopLeft, Sparkles, Workflow } from "lucide-react";
+import { Calculator, ChartNoAxesCombined, MessageSquareText, PanelsTopLeft, Sparkles, UtensilsCrossed, Workflow } from "lucide-react";
 
 export const products = [
   {
     slug: "neural-command",
-    name: "F&B Automation Dashboard",
-    eyebrow: "RESTAURANT OPERATIONS",
-    description: "Track sales, orders, performance, and business signals in one clear dashboard built for F&B owners.",
-    longDescription: "The F&B Automation Dashboard brings the daily numbers into one clear view. It is designed for restaurant owners who want to see performance quickly without digging through scattered spreadsheets.",
+    name: "P&L Automation System",
+    eyebrow: "FINANCE AUTOMATION",
+    description: "Automatically structure revenue, cost, expenses, and profit data so owners can understand performance without messy manual spreadsheets.",
+    longDescription: "The P&L Automation System turns scattered numbers into a clearer financial view. It is designed for owners who want a practical way to understand revenue, costs, expenses, and profit without repeating manual spreadsheet work.",
     price: "RM 4,900",
     cadence: "starting project fee",
-    icon: ChartNoAxesCombined,
+    icon: Calculator,
     gradient: "from-cyan-400/25 via-blue-500/10 to-transparent",
-    features: ["Sales and order overview", "Performance snapshot", "Owner-friendly dashboard", "Workflow improvement plan"],
+    features: ["Revenue and cost structure", "Expense tracking view", "Profit summary dashboard", "Manual workflow improvement plan"],
   },
   {
     slug: "vision-layer",
-    name: "Customer Feedback System",
-    eyebrow: "CUSTOMER INSIGHTS",
-    description: "Collect feedback, identify common issues, and understand what customers actually want before problems grow.",
-    longDescription: "The Customer Feedback System turns simple responses into a useful owner view. It helps businesses spot recurring issues and organize practical improvement actions.",
+    name: "Sales Tracking Dashboard",
+    eyebrow: "SALES INTELLIGENCE",
+    description: "Track sales activity, revenue movement, customer patterns, and business signals in one clean dashboard.",
+    longDescription: "The Sales Tracking Dashboard organizes sales activity and revenue movement into one owner-friendly view. It helps teams see patterns, compare results, and respond to useful business signals.",
     price: "RM 3,800",
     cadence: "prototype package",
-    icon: MessageSquareText,
+    icon: ChartNoAxesCombined,
     gradient: "from-violet-400/25 via-fuchsia-500/10 to-transparent",
-    features: ["Simple response collection", "Common issue summaries", "Customer insight dashboard", "Improvement action list"],
+    features: ["Sales activity overview", "Revenue movement view", "Customer pattern tracking", "Decision-ready dashboard"],
   },
   {
     slug: "signal-os",
-    name: "Small Business Website MVP",
-    eyebrow: "DIGITAL PRESENCE",
-    description: "Build a clean website that helps customers understand your business, contact you, and take action.",
-    longDescription: "The Small Business Website MVP creates a clear, credible digital presence without unnecessary complexity. It focuses on the information and actions customers need most.",
+    name: "F&B Operations Dashboard",
+    eyebrow: "RESTAURANT OPERATIONS",
+    description: "A focused dashboard for restaurants and food businesses to understand sales, orders, performance, and operational signals.",
+    longDescription: "The F&B Operations Dashboard brings daily sales, order, and performance signals into one clear view. It is designed for food businesses that need faster visibility without digging through scattered spreadsheets.",
     price: "RM 2,900",
     cadence: "starter engagement",
-    icon: PanelsTopLeft,
+    icon: UtensilsCrossed,
     gradient: "from-cyan-400/20 via-violet-500/10 to-transparent",
-    features: ["Responsive website MVP", "Clear service positioning", "Contact and action flows", "Practical launch roadmap"],
+    features: ["Sales and order overview", "Performance snapshot", "Owner-friendly dashboard", "Workflow improvement plan"],
   },
   {
     slug: "workflow-automation",
@@ -49,13 +49,47 @@ export const products = [
     gradient: "from-violet-400/25 via-cyan-500/10 to-transparent",
     features: ["Workflow mapping", "Form and dashboard concepts", "AI-assisted task flow", "Implementation roadmap"],
   },
+  {
+    slug: "customer-feedback",
+    name: "Customer Feedback System",
+    eyebrow: "CUSTOMER INSIGHTS",
+    description: "Collect feedback, identify repeated issues, and turn customer opinions into clear improvement actions.",
+    longDescription: "The Customer Feedback System turns simple responses into a useful owner view. It helps businesses spot recurring issues and organize practical improvement actions.",
+    price: "RM 2,400",
+    cadence: "feedback MVP",
+    icon: MessageSquareText,
+    gradient: "from-violet-400/25 via-fuchsia-500/10 to-transparent",
+    features: ["Simple response collection", "Common issue summaries", "Customer insight dashboard", "Improvement action list"],
+  },
+  {
+    slug: "business-website-mvp",
+    name: "Business Website MVP",
+    eyebrow: "DIGITAL PRESENCE",
+    description: "A clean website MVP that helps customers understand the business, contact the owner, and take action.",
+    longDescription: "The Business Website MVP creates a clear, credible digital presence without unnecessary complexity. It focuses on the information and actions customers need most.",
+    price: "RM 2,900",
+    cadence: "starter website",
+    icon: PanelsTopLeft,
+    gradient: "from-cyan-400/20 via-violet-500/10 to-transparent",
+    features: ["Responsive website MVP", "Clear service positioning", "Contact and action flows", "Practical launch roadmap"],
+  },
 ];
 
 export const projects = [
-  { title: "VvAI F&B Dashboard", tag: "F&B System", stat: "Sales, orders, and performance view", label: "A dashboard concept for helping restaurant owners understand business performance without digging through messy spreadsheets.", icon: ChartNoAxesCombined },
+  { title: "VvAI P&L System", tag: "Finance Automation", stat: "Revenue, costs, and profit view", label: "A dashboard concept for helping owners understand business performance without repeating messy spreadsheet calculations.", icon: Calculator },
   { title: "Creator Product System", tag: "Creator Workflow", stat: "Digital product planning", label: "A system idea for helping creators organize offers, content, products, and customer feedback.", icon: Sparkles },
   { title: "Business Feedback Hub", tag: "Customer System", stat: "Feedback collection and review", label: "A simple feedback system that helps owners collect user opinions and turn them into improvement actions.", icon: MessageSquareText },
 ];
+
+export type WhopProduct = {
+  name: string;
+  description: string;
+  priceOrStatus: string;
+  externalUrl: string;
+};
+
+// Populate this list when real Whop product links are ready.
+export const whopProducts: WhopProduct[] = [];
 
 export const dashboardStats = [
   ["Active clients", "12", "+18%"],
@@ -65,8 +99,8 @@ export const dashboardStats = [
 ];
 
 export const adminProjects = [
-  ["Atlas Intelligence", "AI Strategy", "In progress", "72%"],
-  ["Private Ledger AI", "Product Design", "Review", "91%"],
-  ["Orbit Launch Lab", "Automation", "Discovery", "34%"],
-  ["Vanta Ops", "Data Layer", "In progress", "58%"],
+  ["VvAI F&B Dashboard", "Operations Dashboard", "In progress", "72%"],
+  ["Business Feedback Hub", "Customer Insights", "Review", "91%"],
+  ["Creator Product System", "Workflow MVP", "Discovery", "34%"],
+  ["Small Business Website", "Digital Presence", "In progress", "58%"],
 ];

@@ -8,8 +8,8 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
-        default: "bg-cyan px-5 py-3 text-slate-950 hover:bg-white shadow-glow",
-        outline: "border border-white/15 bg-white/[.03] px-5 py-3 text-white hover:border-cyan/60 hover:bg-cyan/10",
+        default: "bg-gradient-to-r from-cyan to-cyan/80 px-5 py-3 text-slate-950 shadow-glow hover:from-white hover:to-cyan",
+        outline: "border border-white/15 bg-white/[.035] px-5 py-3 text-white hover:border-cyan/60 hover:bg-cyan/10",
         ghost: "px-4 py-2 text-slate-300 hover:bg-white/[.06] hover:text-white",
       },
       size: { default: "", sm: "px-4 py-2 text-xs", lg: "px-6 py-3.5" },

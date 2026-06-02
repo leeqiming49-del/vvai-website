@@ -1,12 +1,20 @@
+import Link from "next/link";
+import { ExternalLink } from "lucide-react";
 import { ProductCard } from "@/components/product-card";
 import { PageShell } from "@/components/page-shell";
 import { SectionHeading } from "@/components/section-heading";
-import { products } from "@/lib/data";
+import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
+import { products, whopProducts } from "@/lib/data";
 
 export default function ProductsPage() {
   return <PageShell><section className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
-    <SectionHeading eyebrow="PRODUCTS" title="Private systems for high-leverage work." text="Each product is a focused starting point. The final system is shaped around your operational reality, data, and ambitions." />
-    <div className="mt-12 grid gap-5 md:grid-cols-3">{products.map((product) => <ProductCard key={product.slug} product={product} />)}</div>
-    <div className="mt-14 rounded-2xl border border-white/10 bg-white/[.025] p-6 text-sm leading-6 text-slate-400">All offers are prototype packages for this MVP showcase. No checkout or payment is processed online.</div>
+    <SectionHeading eyebrow="VVAI SOLUTIONS" title="Useful systems for practical business problems." text="Start with a clear need: understand P&L, track sales, improve operations, collect feedback, build a credible website, or reduce repeated manual work." />
+    <div className="mt-12 grid gap-5 md:grid-cols-2 xl:grid-cols-3">{products.map((product) => <ProductCard key={product.slug} product={product} />)}</div>
+    <div className="mt-14 rounded-2xl border border-cyan/15 bg-gradient-to-r from-cyan/[.055] to-violet/[.04] p-6 text-sm leading-6 text-slate-400">Every VvAI solution is shown as an MVP starting point. The scope is shaped around the real workflow, and no checkout or payment is processed online.</div>
+    {whopProducts.length > 0 && <section className="mt-24">
+      <SectionHeading eyebrow="DIGITAL PRODUCTS" title="Available on Whop." text="Explore VvAI digital products through the official external product pages." />
+      <div className="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">{whopProducts.map((product) => <Card key={product.externalUrl} className="bg-white/[.025] p-6"><p className="text-xs font-bold tracking-[.18em] text-cyan">{product.priceOrStatus}</p><h3 className="mt-4 text-xl font-semibold text-white">{product.name}</h3><p className="mt-3 text-sm leading-6 text-slate-400">{product.description}</p><Button className="mt-6" variant="outline" asChild><Link href={product.externalUrl} target="_blank" rel="noreferrer">View on Whop <ExternalLink size={15} /></Link></Button></Card>)}</div>
+    </section>}
   </section></PageShell>;
 }

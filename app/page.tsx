@@ -19,7 +19,7 @@ export default function Home() {
           <SectionHeading eyebrow="CORE SOLUTIONS" title="Automation built for real business problems." text="From F&B dashboards to customer feedback systems, VvAI focuses on tools that help owners see what is happening, reduce manual work, and make better decisions." />
           <Button variant="ghost" className="hidden md:flex" asChild><Link href="/products">View all <ChevronRight size={15} /></Link></Button>
         </div>
-        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-4">{products.map((product) => <ProductCard key={product.slug} product={product} />)}</div>
+        <div className="mt-10 grid gap-4 md:grid-cols-2 xl:grid-cols-3">{products.map((product) => <ProductCard key={product.slug} product={product} />)}</div>
       </section>
       <section className="relative border-y border-white/[.07] bg-white/[.012]">
         <div className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
