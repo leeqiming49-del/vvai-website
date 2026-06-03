@@ -8,7 +8,7 @@ import { BrandLogo } from "@/components/brand-logo";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
-const links = [["Home", "/"], ["About", "/about"], ["Products", "/products"], ["Contact", "/contact"], ["Feedback", "/feedback"]];
+const links = [["Home", "/"], ["About", "/about"], ["Products", "/products"], ["Contact", "/contact"]];
 
 export function Navbar() {
   const [open, setOpen] = useState(false);

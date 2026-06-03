@@ -2,7 +2,6 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, ArrowRight, CheckCircle2 } from "lucide-react";
 import { PageShell } from "@/components/page-shell";
-import { PaymentPanel } from "@/components/payment-panel";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
@@ -33,8 +32,8 @@ export default async function ProductDetailPage({ params }: { params: Promise<{ 
           </div>
         </div>
         <div className="space-y-4">
-          <Card className="border-cyan/15 bg-gradient-to-br from-cyan/[.07] to-violet/[.04] p-6"><p className="text-xs font-bold tracking-[.18em] text-slate-500">MVP STARTING POINT</p><p className="mt-3 text-3xl font-semibold text-white">{product.price}</p><p className="mt-1 text-xs text-slate-500">{product.cadence}</p><Button className="mt-5 w-full" asChild><Link href="/contact">Start a Project <ArrowRight size={15} /></Link></Button></Card>
-          <PaymentPanel />
+          <Card className="border-cyan/15 bg-gradient-to-br from-cyan/[.07] to-violet/[.04] p-6"><p className="text-xs font-bold tracking-[.18em] text-slate-500">AVAILABILITY</p><p className="mt-3 text-2xl font-semibold text-white">{product.status}</p><p className="mt-2 text-sm leading-6 text-slate-400">This solution is available as a custom project request. VvAI will scope it around the workflow, dashboard, or automation need you want to improve.</p><p className="mt-3 text-xs font-bold tracking-[.14em] text-cyan">{product.availability}</p><Button className="mt-5 w-full" asChild><Link href="/contact">Start a Project <ArrowRight size={15} /></Link></Button></Card>
+          <Card className="bg-white/[.025] p-6"><p className="text-xs font-bold tracking-[.18em] text-cyan">NOT A CHECKOUT PRODUCT</p><p className="mt-3 text-sm leading-6 text-slate-400">VvAI Solutions are custom directions, prototypes, or request-based systems. The only current external product is VvAI Starter on Whop.</p></Card>
         </div>
       </div>
     </section>

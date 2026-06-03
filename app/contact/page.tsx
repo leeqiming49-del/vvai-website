@@ -27,7 +27,6 @@ export default function ContactPage() {
             <Link href={contactInfo.whatsappUrl} target="_blank" rel="noreferrer" className="flex gap-2 transition hover:text-white"><MessageCircle className="shrink-0 text-cyan" size={17} /> {contactInfo.whatsapp} <ExternalLink size={13} /></Link>
           </div>
           <Button className="mt-6 w-full" variant="outline" asChild><Link href={contactInfo.whatsappUrl} target="_blank" rel="noreferrer"><MessageCircle size={16} /> Chat on WhatsApp</Link></Button>
-          <Button className="mt-3 w-full" variant="ghost" asChild><Link href={contactInfo.feedbackFormUrl} target="_blank" rel="noreferrer">Feedback & Early Access <ExternalLink size={15} /></Link></Button>
         </Card>
       </div>
     </div>
