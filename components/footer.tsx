@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandLogo } from "@/components/brand-logo";
+import { contactInfo } from "@/lib/data";
 
 export function Footer() {
   return (
@@ -9,11 +10,13 @@ export function Footer() {
           <div className="mb-3"><BrandLogo className="text-2xl" /></div>
           Private AI products, automation systems, and digital tools for practical business workflows.
         </div>
-        <div className="flex gap-5 md:justify-end">
+        <div className="flex flex-wrap gap-5 md:justify-end">
           <Link href="/products" className="hover:text-white">Products</Link>
           <Link href="/contact" className="hover:text-white">Contact</Link>
-          <Link href="/login" className="hover:text-white">Login</Link>
-          <Link href="/admin" className="hover:text-white">Admin</Link>
+          <Link href={contactInfo.emailUrl} className="hover:text-white">Email</Link>
+          <Link href={contactInfo.instagramUrl} target="_blank" rel="noreferrer" className="hover:text-white">Instagram</Link>
+          <Link href={contactInfo.whopUrl} target="_blank" rel="noreferrer" className="hover:text-white">Whop</Link>
+          <Link href={contactInfo.whatsappUrl} target="_blank" rel="noreferrer" className="hover:text-white">WhatsApp</Link>
         </div>
       </div>
     </footer>

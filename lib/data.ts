@@ -83,13 +83,36 @@ export const projects = [
 
 export type WhopProduct = {
   name: string;
+  category: string;
   description: string;
+  fullDescription: string;
+  targetUsers: string;
   priceOrStatus: string;
   externalUrl: string;
 };
 
-// Populate this list when real Whop product links are ready.
-export const whopProducts: WhopProduct[] = [];
+export const whopProducts: WhopProduct[] = [
+  {
+    name: "VvAI Starter",
+    category: "AI AUTOMATION / F&B OPERATIONS",
+    description: "A free starter community for F&B owners who want to explore AI automation, reduce manual work, and improve business operations.",
+    fullDescription: "VvAI Starter is an F&B automation community for restaurant, café, and bar owners who want to understand how AI can improve operations. Members can connect with other operators, learn automation tool insights, and explore ways to cut costs, improve efficiency, and prepare for future dashboard-based systems.",
+    targetUsers: "Restaurant, café, and bar owners looking to optimize operations and reduce costs with AI tools.",
+    priceOrStatus: "CURRENTLY FREE",
+    externalUrl: "https://whop.com/vvai/",
+  },
+];
+
+export const contactInfo = {
+  email: "officialvvai@gmail.com",
+  emailUrl: "mailto:officialvvai@gmail.com",
+  instagramUrl: "https://www.instagram.com/vvai_official/",
+  whopUrl: "https://whop.com/vvai/",
+  location: "Malaysia",
+  whatsapp: "0126340073",
+  whatsappUrl: "https://wa.me/60126340073",
+  feedbackFormUrl: "https://forms.gle/iSQ6eBDcFWek89AJ8",
+};
 
 export const dashboardStats = [
   ["Active clients", "12", "+18%"],
