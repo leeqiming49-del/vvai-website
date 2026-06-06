@@ -37,10 +37,10 @@ export default function LoginPage() {
         <Link href="/" className="mb-8 flex w-fit"><BrandLogo className="text-3xl" /></Link>
         <Card className="border-cyan/15 bg-white/[.035] p-7 shadow-[0_24px_90px_rgba(0,0,0,.35)] md:p-8">
           <div className="flex items-center gap-2 text-cyan"><LockKeyhole size={18} /><span className="text-xs font-bold tracking-[.18em]">PRIVATE CLIENT PORTAL</span></div>
-          <h1 className="mt-5 text-4xl font-semibold tracking-tight text-white">Welcome back to VvAI</h1>
-          <p className="mt-3 text-sm leading-6 text-slate-500">Access the private VvAI client portal prototype for dashboards, automation systems, and project updates.</p>
+          <h1 className="mt-5 text-4xl font-semibold tracking-tight text-white">Private client portal prototype</h1>
+          <p className="mt-3 text-sm leading-6 text-slate-500">Public access is not open yet. For project requests, please use the Contact page.</p>
           <p className="mt-4 rounded-xl border border-cyan/15 bg-cyan/[.06] px-4 py-3 text-xs leading-5 text-cyan">Prototype access only. Authentication is not connected yet.</p>
-          <form className="mt-7 space-y-4" onSubmit={(event) => { event.preventDefault(); setMessage("Mock login successful. Use the dashboard preview below."); }}>
+          <form className="mt-7 space-y-4" onSubmit={(event) => { event.preventDefault(); setMessage("Email login is not connected yet. Public portal access is not open."); }}>
             <label className="block space-y-2">
               <span className="text-xs font-semibold text-slate-400">Email address</span>
               <Input required type="email" placeholder="officialvvai@gmail.com" />
@@ -61,9 +61,9 @@ export default function LoginPage() {
             <Button className="w-full">Sign In <ArrowRight size={15} /></Button>
           </form>
           <div className="my-5 flex items-center gap-3 text-[10px] font-bold tracking-[.18em] text-slate-600"><span className="h-px flex-1 bg-white/10" />OR<span className="h-px flex-1 bg-white/10" /></div>
-          <Button variant="outline" className="w-full" onClick={() => setMessage("Google login is UI-only in this MVP.")}><GoogleMark /> Continue with Google</Button>
+          <Button variant="outline" className="w-full" onClick={() => setMessage("Google login is not connected yet. Public portal access is not open.")}><GoogleMark /> Continue with Google</Button>
           <p className="mt-5 text-center text-xs text-slate-600">Need access? <Link href="/contact" className="font-semibold text-cyan hover:text-white">Request access</Link></p>
-          {message && <div className="mt-5 rounded-xl border border-cyan/20 bg-cyan/10 p-3 text-xs leading-5 text-cyan">{message} <Link href="/admin" className="font-bold underline">Open admin preview</Link></div>}
+          {message && <div className="mt-5 rounded-xl border border-cyan/20 bg-cyan/10 p-3 text-xs leading-5 text-cyan">{message}</div>}
         </Card>
       </motion.section>
       <motion.aside initial={{ opacity: 0, x: 22 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.65, ease: "easeOut", delay: 0.08 }} className="hidden lg:block">

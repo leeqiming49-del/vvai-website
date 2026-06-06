@@ -11,7 +11,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { contactInfo } from "@/lib/data";
 
 export default function ContactPage() {
-  return <PageShell><section className="mx-auto max-w-7xl px-5 py-24 lg:px-8">
+  return <PageShell><section className="mx-auto max-w-7xl px-5 py-16 md:py-24 lg:px-8">
     <SectionHeading eyebrow="START A PROJECT" title="Tell VvAI what needs to work better." text="Share the workflow, repeated task, dashboard idea, or website need. The best MVP starts with a clear business problem." />
     <div className="mt-12 grid gap-5 lg:grid-cols-2">
       <Card className="border-cyan/15 bg-white/[.025] p-6 md:p-8"><h2 className="text-xl font-semibold text-white">Project request</h2><p className="mb-6 mt-2 text-sm text-slate-500">Prototype form. Messages stay in this browser session only.</p><MockForm buttonLabel="Start a Project" successMessage="Project request captured locally. No email was sent."><Input required placeholder="Your name" /><Input required type="email" placeholder="Email address" /><Input placeholder="Business or project name" /><Textarea required placeholder="What manual process, dashboard, or digital tool would you like to improve?" /></MockForm></Card>

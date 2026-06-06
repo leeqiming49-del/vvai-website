@@ -66,8 +66,8 @@ export function HeroGeometric({
   };
 
   return (
-    <section className="relative flex min-h-[760px] w-full items-center justify-center overflow-hidden bg-[#030303]">
-      <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/[0.06] via-transparent to-cyan-500/[0.06] blur-3xl" />
+    <section className="relative flex min-h-[620px] w-full items-center justify-center overflow-hidden bg-[#030303] md:min-h-[760px]">
+      <div className="absolute inset-0 bg-gradient-to-br from-indigo-500/[0.04] via-transparent to-cyan-500/[0.05] blur-2xl md:blur-3xl" />
       <div className="absolute inset-0 overflow-hidden">
         <ElegantShape delay={0.3} width={600} height={140} rotate={12} gradient="from-indigo-500/[0.18]" className="left-[-55%] top-[12%] sm:left-[-18%] md:left-[-5%] md:top-[20%]" />
         <ElegantShape delay={0.5} width={500} height={120} rotate={-15} gradient="from-cyan-500/[0.16]" className="right-[-65%] top-[73%] sm:right-[-25%] md:right-0 md:top-[75%]" />
@@ -81,14 +81,14 @@ export function HeroGeometric({
           <span className="text-xs font-semibold tracking-[.16em] text-white/60">{badge}</span>
         </motion.div>
         <motion.div custom={1} variants={fadeUpVariants} initial="hidden" animate="visible">
-          <h1 className="text-5xl font-bold leading-[.98] tracking-[-.07em] sm:text-7xl md:text-8xl lg:text-[104px]">
+          <h1 className="text-4xl font-bold leading-[1.02] tracking-[-.06em] sm:text-6xl md:text-8xl lg:text-[104px]">
             <span className="bg-gradient-to-b from-white to-white/75 bg-clip-text text-transparent">{title1}</span>
             <br />
             <span className="bg-gradient-to-r from-cyan via-white/90 to-violet bg-clip-text text-transparent">{title2}</span>
           </h1>
         </motion.div>
         <motion.div custom={2} variants={fadeUpVariants} initial="hidden" animate="visible">
-          <p className="mx-auto mt-7 max-w-2xl text-sm font-light leading-7 tracking-wide text-white/50 sm:text-base md:text-lg">{description}</p>
+          <p className="mx-auto mt-6 max-w-2xl text-sm font-light leading-6 tracking-wide text-white/50 sm:text-base md:mt-7 md:text-lg md:leading-7">{description}</p>
         </motion.div>
         <motion.div custom={3} variants={fadeUpVariants} initial="hidden" animate="visible" className="mt-9 flex flex-wrap justify-center gap-3">
           <Button size="lg" asChild><Link href="/products">View Solutions <ArrowRight size={16} /></Link></Button>
