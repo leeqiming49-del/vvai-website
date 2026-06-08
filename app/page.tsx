@@ -1,13 +1,13 @@
 import Link from "next/link";
 import { ArrowRight, BriefcaseBusiness, ChevronRight, GraduationCap, Store, UserRoundSearch, UsersRound, UtensilsCrossed } from "lucide-react";
+import { CoreSolutions } from "@/components/core-solutions";
 import { PageShell } from "@/components/page-shell";
-import { ProductCard } from "@/components/product-card";
 import { SectionHeading } from "@/components/section-heading";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { HeroGeometric } from "@/components/ui/shape-landing-hero";
-import { products, projects } from "@/lib/data";
+import { projects } from "@/lib/data";
 
 const audienceCards = [
   ["F&B Owners", "Clearer daily operations and performance views.", UtensilsCrossed],
@@ -28,9 +28,8 @@ export default function Home() {
           <SectionHeading eyebrow="CORE SOLUTIONS" title="Automation built for real business problems." text="From F&B dashboards to customer feedback systems, VvAI focuses on tools that help owners see what is happening, reduce manual work, and make better decisions." />
           <Button variant="ghost" className="hidden md:flex" asChild><Link href="/products">View all <ChevronRight size={15} /></Link></Button>
         </div>
-        <div className="mt-8 grid gap-4 md:hidden">{products.filter((product) => ["neural-command", "vision-layer", "workflow-automation"].includes(product.slug)).map((product) => <ProductCard key={product.slug} product={product} />)}</div>
+        <CoreSolutions />
         <div className="mt-5 md:hidden"><Button variant="outline" className="w-full" asChild><Link href="/products">View all solutions <ChevronRight size={15} /></Link></Button></div>
-        <div className="mt-10 hidden gap-4 md:grid md:grid-cols-2 xl:grid-cols-3">{products.map((product) => <ProductCard key={product.slug} product={product} />)}</div>
       </section>
       <section className="relative hidden border-y border-white/[.07] bg-white/[.012] md:block">
         <div className="mx-auto max-w-7xl px-5 py-24 lg:px-8">

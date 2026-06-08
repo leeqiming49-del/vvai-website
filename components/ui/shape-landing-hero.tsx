@@ -71,9 +71,9 @@ export function HeroGeometric({
       <div className="absolute inset-0 overflow-hidden">
         <ElegantShape delay={0.3} width={600} height={140} rotate={12} gradient="from-indigo-500/[0.18]" className="left-[-55%] top-[12%] sm:left-[-18%] md:left-[-5%] md:top-[20%]" />
         <ElegantShape delay={0.5} width={500} height={120} rotate={-15} gradient="from-cyan-500/[0.16]" className="right-[-65%] top-[73%] sm:right-[-25%] md:right-0 md:top-[75%]" />
-        <ElegantShape delay={0.4} width={300} height={80} rotate={-8} gradient="from-violet-500/[0.16]" className="bottom-[7%] left-[-20%] sm:left-[5%] md:left-[10%]" />
-        <ElegantShape delay={0.6} width={200} height={60} rotate={20} gradient="from-amber-500/[0.12]" className="right-[-10%] top-[12%] sm:right-[15%] md:right-[20%]" />
-        <ElegantShape delay={0.7} width={150} height={40} rotate={-25} gradient="from-cyan-500/[0.18]" className="left-[14%] top-[7%] md:left-[25%] md:top-[10%]" />
+        <ElegantShape delay={0.4} width={300} height={80} rotate={-8} gradient="from-violet-500/[0.16]" className="bottom-[7%] left-[-20%] hidden sm:left-[5%] md:left-[10%] md:block" />
+        <ElegantShape delay={0.6} width={200} height={60} rotate={20} gradient="from-amber-500/[0.12]" className="right-[-10%] top-[12%] hidden sm:right-[15%] md:right-[20%] md:block" />
+        <ElegantShape delay={0.7} width={150} height={40} rotate={-25} gradient="from-cyan-500/[0.18]" className="left-[14%] top-[7%] hidden md:left-[25%] md:top-[10%] md:block" />
       </div>
       <div className="relative z-10 mx-auto max-w-5xl px-5 py-24 text-center md:px-6">
         <motion.div custom={0} variants={fadeUpVariants} initial="hidden" animate="visible" className="mb-8 inline-flex items-center gap-2 rounded-full border border-white/[0.1] bg-white/[0.04] px-3 py-1.5 md:mb-12">
